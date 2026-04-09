@@ -34,7 +34,7 @@ class Switchboard:
             raise ValueError("raw_call должен быть строкой.")
         fields = raw_call.split(",")
         if len(fields) != 6:
-            raise ValueError(f"Ожидается ровно 6 полей, разделённых запятой. Передано: {len(fields)}.")
+            raise ValueError(f"Ожидается ровно 6 полей. Передано: {len(fields)}.")
         return fields
 
     @staticmethod
@@ -44,7 +44,7 @@ class Switchboard:
         except ValueError:
             raise ValueError(f"Некорректный id пользователя: '{user_id}'. Ожидается целое число.")
         if uid < 0:
-            raise ValueError(f"id пользователя должен быть числом неотрицательным.Получено: {uid}.")
+            raise ValueError(f"id пользователя должен быть числом неотрицательным. Получено: {uid}.")
         return uid
 
     @staticmethod

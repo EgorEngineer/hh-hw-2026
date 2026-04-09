@@ -1,6 +1,6 @@
 import pytest
 
-from app.switchboard import Switchboard, ActiveCall
+from app.switchboard import Switchboard
 from app.users import ForeignUser, LocalUser
 
 
